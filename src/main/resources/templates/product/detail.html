@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<htmlhtml xmlns:th="http://www.thymeleaf.org">
+<html xmlns:th="http://www.thymeleaf.org">
 <head>
   <meta charset="UTF-8" />
   <title th:text="'商品詳細 - ' + ${name}">商品詳細</title>
 </head>
 <body>
-	<header th:replace="layout/_header :: header"></header>
+	<header th:replace="~{layout/_header :: header}"></header>
 	<main>
   <h1>商品詳細ページ</h1>
 
@@ -16,6 +16,6 @@
 
   <a href="/products">▶ 商品一覧へ戻る</a>
   </main>
-  <footer th:replace="layout/_footer :: footer"></footer>
+  <footer th:replace="~{layout/_footer :: footer}"></footer>
 </body>
 </html>
